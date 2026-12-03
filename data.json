@@ -4,6 +4,6 @@
     "App_version": "1.0.1",
     "Decompiler_Version": "1.0.0",
     "Raknet": false,
-    "injector_regular": false,
+    "injector_regular": true,
     "Emulator_useable": true
 }
