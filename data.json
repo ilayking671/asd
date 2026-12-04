@@ -3,7 +3,7 @@
     "Dll_Version": "1.0.2", 
     "App_version": "1.0.2",
     "Decompiler_Version": "1.0.0",
-    "Raknet": false,
+    "Raknet": true,
     "injector_regular": true,
     "Emulator_useable": true
 }
