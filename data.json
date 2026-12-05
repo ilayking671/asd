@@ -1,7 +1,7 @@
 {
     "Emulator_Version": "1.0.1", 
-    "Dll_Version": "1.0.4", 
-    "App_version": "1.0.4",
+    "Dll_Version": "1.0.1", 
+    "App_version": "1.0.1",
     "Decompiler_Version": "1.0.0",
     "Raknet": true,
     "injector_regular": true,
